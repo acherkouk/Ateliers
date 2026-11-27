@@ -1,0 +1,29 @@
+body {
+    display: flex;
+    flex-wrap:wrap;
+}
+.card {
+    display: flex;
+    flex-wrap:wrap;
+    flex-direction: column;
+    flex: 1;
+    border-radius: 10px;
+    border-color: black ;
+}
+.nom {
+    display: flex;
+    flex-direction: row;
+}
+.matricule {
+    color: #a19f9f;
+}
+.data {
+    color: #a19f9f;
+    display: flex;
+    flex-direction: column;
+}
+.result {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
